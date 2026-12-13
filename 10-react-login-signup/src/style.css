@@ -1,0 +1,4 @@
+body { font: 16px Arial; background: #eef2f7; }
+main { max-width: 360px; margin: 60px auto; background: white; padding: 24px; border-radius: 10px; }
+form { display: grid; gap: 12px; }
+input, button { padding: 10px; }

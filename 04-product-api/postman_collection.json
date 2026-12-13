@@ -1,0 +1,73 @@
+{
+  "info": {
+    "name": "22CDL71 Experiment 4 - Products API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET all products",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3001/api/products"
+      }
+    },
+    {
+      "name": "GET product by ID",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3001/api/products/1"
+      }
+    },
+    {
+      "name": "CREATE product",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\":\"Phone\",\"price\":25000}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": "http://localhost:3001/api/products"
+      }
+    },
+    {
+      "name": "UPDATE product",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\":\"Phone Pro\",\"price\":30000}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": "http://localhost:3001/api/products/1"
+      }
+    },
+    {
+      "name": "DELETE product",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:3001/api/products/1"
+      }
+    }
+  ]
+}

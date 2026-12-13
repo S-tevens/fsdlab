@@ -1,0 +1,4 @@
+.wrap { max-width: 620px; margin: 24px auto; font: 16px Arial; }
+form { display: grid; gap: 9px; margin-bottom: 25px; }
+input, select, button { padding: 10px; }
+small { color: #c00; }

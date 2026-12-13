@@ -1,0 +1,4 @@
+main { font: 16px Arial; max-width: 750px; margin: 30px auto; }
+form, li { display: flex; gap: 8px; margin: 12px 0; }
+input { padding: 9px; flex: 1; }
+button, select { padding: 8px; }

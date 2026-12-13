@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Admission Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Student Admission Form</h1>
+    <form id="form" novalidate>
+      <label>Full name <input id="name" type="text"></label>
+      <small id="nameErr"></small>
+      <label>Email <input id="email" type="email"></label>
+      <small id="emailErr"></small>
+      <label>Course
+        <select id="course">
+          <option value="">Choose course</option>
+          <option>Computer Science</option>
+          <option>Data Science</option>
+          <option>Electronics</option>
+        </select>
+      </label>
+      <small id="courseErr"></small>
+      <label class="check">
+        <input id="terms" type="checkbox"> I accept the terms
+      </label>
+      <small id="termsErr"></small>
+      <button type="submit">Submit</button>
+    </form>
+    <p id="success"></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<main>
+  <h1>MEAN Task Manager</h1>
+  <form (ngSubmit)="add()">
+    <input name="title" [(ngModel)]="title" placeholder="Task title" required>
+    <input name="description" [(ngModel)]="description" placeholder="Description">
+    <button>Add task</button>
+  </form>
+  <p>{{ message }}</p>
+  <ul>
+    <li *ngFor="let task of tasks">
+      <b>{{ task.title }}</b> - {{ task.description }}
+      <select [value]="task.status" (change)="changeStatus(task, $event)">
+        <option>Pending</option>
+        <option>In Progress</option>
+        <option>Completed</option>
+      </select>
+      <button type="button" (click)="remove(task._id)">Delete</button>
+    </li>
+  </ul>
+</main>

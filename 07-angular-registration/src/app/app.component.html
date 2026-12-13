@@ -1,0 +1,46 @@
+<div class="wrap">
+  <h1>Student Registration</h1>
+
+  <h2>1. Template-driven form</h2>
+  <form #td="ngForm" (ngSubmit)="saveTemplate(td)">
+    <input name="name" [(ngModel)]="tdName" required minlength="3"
+      placeholder="Student name" #n="ngModel">
+    <small *ngIf="n.invalid && n.touched">Enter at least 3 characters.</small>
+
+    <input name="email" [(ngModel)]="tdEmail" required email
+      placeholder="Email" #e="ngModel">
+    <small *ngIf="e.invalid && e.touched">Enter a valid email.</small>
+
+    <select name="course" [(ngModel)]="tdCourse" required #c="ngModel">
+      <option value="">Select course</option>
+      <option>Computer Science</option>
+      <option>Data Science</option>
+    </select>
+    <small *ngIf="c.invalid && c.touched">Choose a course.</small>
+    <button [disabled]="td.invalid">Register</button>
+  </form>
+
+  <h2>2. Reactive form</h2>
+  <form [formGroup]="reactiveForm" (ngSubmit)="saveReactive()">
+    <input formControlName="name" placeholder="Student name">
+    <small *ngIf="reactiveForm.controls.name.invalid && reactiveForm.controls.name.touched">
+      Name must have at least 3 characters.
+    </small>
+    <input formControlName="email" placeholder="Email">
+    <small *ngIf="reactiveForm.controls.email.invalid && reactiveForm.controls.email.touched">
+      Enter a valid email.
+    </small>
+    <select formControlName="course">
+      <option value="">Select course</option>
+      <option>Computer Science</option>
+      <option>Data Science</option>
+    </select>
+    <small *ngIf="reactiveForm.controls.course.invalid && reactiveForm.controls.course.touched">
+      Choose a course.
+    </small>
+    <button [disabled]="reactiveForm.invalid">Register</button>
+  </form>
+
+  <h3>Registered students</h3>
+  <ol><li *ngFor="let student of registered">{{ student }}</li></ol>
+</div>
