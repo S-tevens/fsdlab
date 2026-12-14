@@ -1,28 +1,17 @@
-# Experiment 12 - MERN Stack Online Book Store
+# Experiment 12 - MERN Book Store
 
-**Course outcome:** 22CDL71.4 | **Tech:** MongoDB, Express.js, React, Node.js, REST API, Vite, CRUD
+Start MongoDB, then run the API (terminal 1) and the React client (terminal 2); open http://localhost:5173.
 
-## Prerequisites
-- Node.js LTS, MongoDB running locally (or Atlas URI)
-
-## Run
-Keep MongoDB and both processes running.
-
-**Terminal 1 - API server**
+Terminal 1:
 ```powershell
-cd 12-mern-bookstore\server
-Copy-Item .env.example .env        # macOS/Linux: cp .env.example .env
+cd server
+Copy-Item .env.example .env
 npm install
 npm start
 ```
-The API listens on http://localhost:5000.
-
-**Terminal 2 - React client**
+Terminal 2 (from this folder):
 ```powershell
-cd 12-mern-bookstore\client
+cd client
 npm install
 npm run dev
 ```
-Open the Vite URL (usually http://localhost:5173). Enter title, author, ISBN and price to add a book. Click **Edit** to load a book into the form and save changes; click **Delete** to remove one.
-
-ISBN must be unique; the server validates required fields and a non-negative price.
